@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-26T15:55:56.262707+00:00",
-  "count": 14,
+  "updated": "2026-12-01T11:38:12.196215+00:00",
+  "count": 15,
   "vehicles": [
     {
       "id": "39233274649312",
@@ -337,6 +337,25 @@
       "mobileUrl": "https://www.mobile.de/fahrzeuge/details.html?id=58318598746432",
       "reserved": true,
       "listed": "2026-11-26T14:57:58+01:00"
+    },
+    {
+      "id": "59185996371072",
+      "title": "MERCEDES-BENZ Sprinter 314 CDI Automatik Rollstuhlrampe",
+      "make": "MERCEDES-BENZ",
+      "model": "",
+      "price": "34510.00",
+      "priceNet": "29000.00",
+      "vat": true,
+      "km": "270000",
+      "firstRegistration": "201909",
+      "description": "**Mercedes-Benz Sprinter 314 CDI 9-Sitzer mit Rollstuhlrampe\\\\\\\\**\\\\\\\\**Ausstattung:**\\\\\\\\\\\\- Klimaanlage Fahrerbereich\\\\- Heizung\\\\- 3-Punkt-Gurte an allen Sitzen\\\\- Automatik\\\\- Anzeigetafel\\\\\\\\\\\\\\\\**Sonderausstattung:\\\\**\\\\\\\\- Rahmenabsenkung zwischen Achse 1 und 2\\\\- Smartfloor Schienenboden\\\\- 8 Einzelsitze Smartseat Easy, flexibel versetzbar\\\\- 1 Rollstuhlstellplatz (dann 8 Sitze + 1 Rollstuhl)\\\\- Elektrische Doppeltür rechts (Bode)\\\\- Manuell ausklappbare Rollstuhlrampe\\\\- Zusatzheizung Eberspächer\\\\\\\\\\\\\\\\**Sonstiges:**\\\\\\\\\\\\- Guter, gepflegter Zustand\\\\- Ganzjahresreifen neu\\\\- Lichtmaschine im Oktober 2026 erneuert\\\\\\\\\\\\\\\\Für Rückfragen oder eine persönliche Beratung erreichen Sie uns unter +49 (0) 171 362 1298 – per WhatsApp oder telefonisch!\\\\Wir sind Experten in Verzollung und Export und bieten Ihnen dank unserer langjährigen Erfahrung und Kontakte eine reibungslose Abwicklung.\\\\Wir freuen uns auf Ihren Anruf oder Besuch!\\\\\\\\\\\\\\\\**Irrtümer, Änderungen und Zwischenverkauf vorbehalten.**",
+      "images": [
+        "https://img.classistatic.de/api/v1/mo-prod/images/05/058f7514-6b78-49f8-974b-6cdd96ae4794?rule=mo-640.jpg"
+      ],
+      "category": "EstateMinibusUpTo9SeatsVan",
+      "mobileUrl": "https://www.mobile.de/fahrzeuge/details.html?id=59185996371072",
+      "reserved": false,
+      "listed": "2026-12-01T12:36:52+01:00"
     }
   ]
 }
