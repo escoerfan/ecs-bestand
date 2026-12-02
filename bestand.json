@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:41:00.902346+00:00",
+  "updated": "2026-12-02T19:41:24.302547+00:00",
   "count": 15,
   "vehicles": [
     {
@@ -199,8 +199,8 @@
       "title": "KRONE STANDARD PRITSCHEPLANE TOP TÜV Neu",
       "make": "KRONE",
       "model": "",
-      "price": "9401.00",
-      "priceNet": "7900.00",
+      "price": "4641.00",
+      "priceNet": "3900.00",
       "vat": true,
       "km": "",
       "firstRegistration": "201807",
@@ -319,8 +319,8 @@
       "title": "IVECO 70C17 ABSCHLEPPWAGEN SCHIEBEPLATE",
       "make": "IVECO",
       "model": "",
-      "price": "16065.00",
-      "priceNet": "13500.00",
+      "price": "10591.00",
+      "priceNet": "8900.00",
       "vat": true,
       "km": "289000",
       "firstRegistration": "201204",
