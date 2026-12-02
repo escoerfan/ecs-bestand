@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T20:09:03.008470+00:00",
+  "updated": "2026-12-02T16:41:00.902346+00:00",
   "count": 15,
   "vehicles": [
     {
@@ -215,7 +215,7 @@
       ],
       "category": "StakeBodyAndTarpaulinSemiTrailer",
       "mobileUrl": "https://www.mobile.de/fahrzeuge/details.html?id=55281410630688",
-      "reserved": false,
+      "reserved": true,
       "listed": "2026-11-09T11:01:16+01:00"
     },
     {
@@ -340,7 +340,7 @@
     },
     {
       "id": "59187890357984",
-      "title": "MERCEDES-BENZ Sprinter 314/316CDI CITY Rollstuhlrampe TOP",
+      "title": "MERCEDES-BENZ Sprinter 314/316 CDI CITY Rollstuhlrampe TOP",
       "make": "MERCEDES-BENZ",
       "model": "",
       "price": "34510.00",
@@ -348,7 +348,7 @@
       "vat": true,
       "km": "270000",
       "firstRegistration": "201909",
-      "description": "**Mercedes-Benz Sprinter 314 CDI CITY VDL AUFBAU LANG 9-Sitzer mit Rollstuhlrampe Automatik**\\\\\\\\\\\\\\\\**Ausstattung:\\\\**\\\\- Klimaanlage\\\\STANDHEIZUNG\\\\LAWA ANZEIGE\\\\- 3-Punkt-Gurte an allen Sitzen\\\\\\\\\\\\\\\\**Sonderausstattung:\\\\**\\\\\\\\- Rahmenabsenkung zwischen Achse 1 und 2\\\\- Smartfloor Schienenboden\\\\- 8 Einzelsitze Smartseat Easy, flexibel versetzbar\\\\- 1 Rollstuhlstellplatz (dann 8 Sitze + 1 Rollstuhl)\\\\- Elektrische Doppeltür rechts (Bode)\\\\- Manuell ausklappbare Rollstuhlrampe\\\\- Zusatzheizung Eberspächer\\\\\\\\\\\\**Sonstiges:**\\\\\\\\\\\\- TOP Zustand\\\\- Ganzjahresreifen neu\\\\- 1 HAND\\\\\\\\\\\\Für Rückfragen oder eine persönliche Beratung erreichen Sie uns unter +49 (0) 171 362 1298 – per WhatsApp oder telefonisch!\\\\Wir sind Experten in Verzollung und Export und bieten Ihnen dank unserer langjährigen Erfahrung und Kontakte eine reibungslose Abwicklung. Wir freuen uns auf Ihren Anruf oder Besuch!\\\\\\\\\\\\\\\\**Irrtümer, Änderungen und Zwischenverkauf vorbehalten.**",
+      "description": "**Mercedes-Benz Sprinter 314 CDI CITY VDL AUFBAU LANG 9-Sitzer mit Rollstuhlrampe Automatik**\\\\\\\\\\\\\\\\**Ausstattung:\\\\**\\\\- Klimaanlage\\\\- Standheizung\\\\- LAWA Anzeige\\\\- 3-Punkt-Gurte an allen Sitzen\\\\\\\\\\\\\\\\**Sonderausstattung:\\\\**\\\\\\\\- Rahmenabsenkung zwischen Achse 1 und 2\\\\- Smartfloor Schienenboden\\\\- 8 Einzelsitze Smartseat Easy, flexibel versetzbar\\\\- 1 Rollstuhlstellplatz (dann 8 Sitze + 1 Rollstuhl)\\\\- Elektrische Doppeltür rechts (Bode)\\\\- Manuell ausklappbare Rollstuhlrampe\\\\- Zusatzheizung Eberspächer\\\\\\\\\\\\**Sonstiges:**\\\\\\\\\\\\- TOP Zustand\\\\- Ganzjahresreifen neu\\\\- **Aus Erster Hand**\\\\\\\\\\\\Für Rückfragen oder eine persönliche Beratung erreichen Sie uns unter +49 (0) 171 362 1298 – per WhatsApp oder telefonisch!\\\\Wir sind Experten in Verzollung und Export und bieten Ihnen dank unserer langjährigen Erfahrung und Kontakte eine reibungslose Abwicklung. Wir freuen uns auf Ihren Anruf oder Besuch!\\\\\\\\\\\\\\\\**Irrtümer, Änderungen und Zwischenverkauf vorbehalten.**",
       "images": [
         "https://img.classistatic.de/api/v1/mo-prod/images/f5/f5a12280-d9df-418f-9846-8b4ac4456fce?rule=mo-640.jpg",
         "https://img.classistatic.de/api/v1/mo-prod/images/23/23201f6e-0ca1-41a6-bcf8-0c577121064a?rule=mo-640.jpg",
