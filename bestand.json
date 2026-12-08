@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:43:39.140668+00:00",
+  "updated": "2026-12-08T16:25:37.363330+00:00",
   "count": 14,
   "vehicles": [
     {
@@ -199,8 +199,8 @@
       "title": "KRONE STANDARD PRITSCHEPLANE TOP TÜV Neu",
       "make": "KRONE",
       "model": "",
-      "price": "4641.00",
-      "priceNet": "3900.00",
+      "price": "9401.00",
+      "priceNet": "7900.00",
       "vat": true,
       "km": "",
       "firstRegistration": "201807",
@@ -215,7 +215,7 @@
       ],
       "category": "StakeBodyAndTarpaulinSemiTrailer",
       "mobileUrl": "https://www.mobile.de/fahrzeuge/details.html?id=55281410630688",
-      "reserved": true,
+      "reserved": false,
       "listed": "2026-11-09T11:01:16+01:00"
     },
     {
