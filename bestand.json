@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T08:57:10.375679+00:00",
+  "updated": "2026-12-11T10:32:15.934092+00:00",
   "count": 14,
   "vehicles": [
     {
@@ -215,7 +215,7 @@
       ],
       "category": "StakeBodyAndTarpaulinSemiTrailer",
       "mobileUrl": "https://www.mobile.de/fahrzeuge/details.html?id=55281410630688",
-      "reserved": false,
+      "reserved": true,
       "listed": "2026-11-09T11:01:16+01:00"
     },
     {
