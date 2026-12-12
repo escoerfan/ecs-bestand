@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T10:32:15.934092+00:00",
-  "count": 14,
+  "updated": "2026-12-12T12:35:24.549056+00:00",
+  "count": 15,
   "vehicles": [
     {
       "id": "39233274649312",
@@ -337,6 +337,25 @@
       "mobileUrl": "https://www.mobile.de/fahrzeuge/details.html?id=59187890357984",
       "reserved": false,
       "listed": "2026-12-01T12:52:17+01:00"
+    },
+    {
+      "id": "61137839684192",
+      "title": "MERCEDES-BENZ Sprinter 316 CDI 9-Sitzer Euro 6 Dachklima TOP",
+      "make": "MERCEDES-BENZ",
+      "model": "",
+      "price": "21301.00",
+      "priceNet": "17900.00",
+      "vat": true,
+      "km": "119000",
+      "firstRegistration": "201810",
+      "description": "**Mercedes-Benz Sprinter 316 CDI 9-Sitzer Euro 6 TOP Zustand Erste Hand**\\\\\\\\\\\\\\\\**Ausstattung:**\\\\\\\\- Anhängekupplung\\\\- Großer Kofferraum\\\\- 9 Sitze\\\\- Kunstleder Sitze (Leder Optik)\\\\- Aus **erster** Hand!\\\\\\\\**Sonderausstattung:**\\\\\\\\- Dachklima (große Klima auf dem Dach)\\\\- Rückfahrtkamera\\\\- Standheizung\\\\\\\\**Sonstiges:\\\\**\\\\- Neue Baureihe 907\\\\- Pkw-Zulassung (M1), fahrbar mit Führerschein Klasse B\\\\- Standardlänge, Normaldach\\\\- Bereifung 235/65 R16C\\\\\\\\\\\\Für Rückfragen oder eine persönliche Beratung erreichen Sie uns unter +49 (0) 171 362 1298 – per WhatsApp oder telefonisch! Wir sind Experten in Verzollung und Export und bieten Ihnen dank unserer langjährigen Erfahrung und Kontakte eine reibungslose Abwicklung. Wir freuen uns auf Ihren Anruf oder Besuch!\\\\\\\\Irrtümer, Änderungen und Zwischenverkauf vorbehalten.",
+      "images": [
+        "https://img.classistatic.de/api/v1/mo-prod/images/05/058f7514-6b78-49f8-974b-6cdd96ae4794?rule=mo-640.jpg"
+      ],
+      "category": "Clubbus",
+      "mobileUrl": "https://www.mobile.de/fahrzeuge/details.html?id=61137839684192",
+      "reserved": false,
+      "listed": "2026-12-12T13:21:01+01:00"
     }
   ]
 }
