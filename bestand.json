@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T08:17:12.792189+00:00",
-  "count": 13,
+  "updated": "2026-12-17T11:17:29.055468+00:00",
+  "count": 14,
   "vehicles": [
     {
       "id": "39233274649312",
@@ -313,6 +313,30 @@
       "mobileUrl": "https://www.mobile.de/fahrzeuge/details.html?id=61137839684192",
       "reserved": false,
       "listed": "2026-12-12T13:21:01+01:00"
+    },
+    {
+      "id": "62013494127776",
+      "title": "MERCEDES-BENZ Axor 1828 Abrollkipper MP2 Klima Gepflegt",
+      "make": "MERCEDES-BENZ",
+      "model": "",
+      "price": "",
+      "priceNet": "",
+      "vat": false,
+      "km": "420000",
+      "firstRegistration": "200606",
+      "description": "**Mercedes-Benz Axor 1828 MP2 Abrollkipper mit Klima\\\\\\\\**\\\\**Ausstattung:\\\\**\\\\- Abrollanlage Meiller\\\\- Guter, gepflegter Zustand\\\\- MP2\\\\\\\\\\\\\\\\**Sonderausstattung:\\\\**\\\\- Klimaanlage\\\\\\\\\\\\**Sonstiges:**\\\\\\\\- Deutsches Fahrzeug\\\\\\\\\\\\\\\\\\\\Für Rückfragen oder eine persönliche Beratung erreichen Sie uns unter\\\\+49 (0) 171 362 1298 – per WhatsApp oder telefonisch!\\\\\\\\Wir sind Experten in Verzollung und Export und bieten Ihnen dank unserer langjährigen Erfahrung und Kontakte eine reibungslose Abwicklung. Wir freuen uns auf Ihren Anruf oder Besuch!\\\\\\\\\\\\\\\\**Irrtümer, Änderungen und Zwischenverkauf vorbehalten.**",
+      "images": [
+        "https://img.classistatic.de/api/v1/mo-prod/images/3b/3befdb4d-2678-4708-8105-a9a79a964ad6?rule=mo-640.jpg",
+        "https://img.classistatic.de/api/v1/mo-prod/images/30/300931ae-8a53-4d6b-816e-0d16c22c0dfd?rule=mo-640.jpg",
+        "https://img.classistatic.de/api/v1/mo-prod/images/6a/6ab8656a-c65b-4c32-b746-8a96d9b427b9?rule=mo-640.jpg",
+        "https://img.classistatic.de/api/v1/mo-prod/images/e3/e3c7e61e-5461-480d-999c-79d6af1a7f0b?rule=mo-640.jpg",
+        "https://img.classistatic.de/api/v1/mo-prod/images/c7/c735bbdc-44d9-4137-8a6d-40fdd6fb5546?rule=mo-640.jpg",
+        "https://img.classistatic.de/api/v1/mo-prod/images/75/751a9a57-e703-4dbd-b632-cf690fa9352b?rule=mo-640.jpg"
+      ],
+      "category": "RollOffTipperTruck",
+      "mobileUrl": "https://www.mobile.de/fahrzeuge/details.html?id=62013494127776",
+      "reserved": false,
+      "listed": "2026-12-17T12:07:06+01:00"
     }
   ]
 }
