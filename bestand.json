@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T07:44:42.637934+00:00",
-  "count": 14,
+  "updated": "2026-12-17T08:17:12.792189+00:00",
+  "count": 13,
   "vehicles": [
     {
       "id": "39233274649312",
@@ -145,30 +145,6 @@
       "mobileUrl": "https://www.mobile.de/fahrzeuge/details.html?id=53322089742432",
       "reserved": false,
       "listed": "2026-10-29T09:16:17+01:00"
-    },
-    {
-      "id": "54020039834976",
-      "title": "MERCEDES-BENZ ATEGO 824 KOFFER KLIMA LBW KLIMA TOP",
-      "make": "MERCEDES-BENZ",
-      "model": "",
-      "price": "9508.10",
-      "priceNet": "7990.00",
-      "vat": true,
-      "km": "300000",
-      "firstRegistration": "200909",
-      "description": "**Mercedes-Benz Atego 824 Koffer mit Ladebordwand und Klimaanlage**\\\\\\\\\\\\**Ausstattung**:\\\\\\\\- Klimaanlage\\\\E.F.H\\\\- Radio\\\\- Zentralverriegelung\\\\- Federung vorne Blatt, hinten Luft\\\\AHK\\\\\\\\\\\\**Sonderausstattung:\\\\**\\\\- Ladebordwand\\\\\\\\**Sonstiges:\\\\**\\\\- Gepflegter Zustand\\\\\\\\Für Rückfragen oder eine persönliche Beratung erreichen Sie uns unter\\\\+49 (0) 171 362 1298 – per WhatsApp oder telefonisch! Wir sind Experten in Verzollung und Export und bieten Ihnen dank unserer langjährigen Erfahrung und Kontakte eine reibungslose Abwicklung. Wir freuen uns auf Ihren Anruf oder Besuch!\\\\\\\\\\\\**Irrtümer, Änderungen und Zwischenverkauf vorbehalten.**",
-      "images": [
-        "https://img.classistatic.de/api/v1/mo-prod/images/ea/ea02a1fd-7875-47d9-8c98-05808082f858?rule=mo-640.jpg",
-        "https://img.classistatic.de/api/v1/mo-prod/images/53/53bfa752-e45f-4138-bc26-87b330691186?rule=mo-640.jpg",
-        "https://img.classistatic.de/api/v1/mo-prod/images/02/022a703e-c5b2-41f6-a74e-7e696dcfd0d6?rule=mo-640.jpg",
-        "https://img.classistatic.de/api/v1/mo-prod/images/26/26f1da34-6c2c-4ebe-9d04-5e4d406414b2?rule=mo-640.jpg",
-        "https://img.classistatic.de/api/v1/mo-prod/images/32/320bced3-f97a-461c-b95f-12b3d05ed284?rule=mo-640.jpg",
-        "https://img.classistatic.de/api/v1/mo-prod/images/d8/d84301d8-5825-4708-920d-9f5721413898?rule=mo-640.jpg"
-      ],
-      "category": "BoxVan",
-      "mobileUrl": "https://www.mobile.de/fahrzeuge/details.html?id=54020039834976",
-      "reserved": true,
-      "listed": "2026-11-02T07:56:13+01:00"
     },
     {
       "id": "54623603847296",
