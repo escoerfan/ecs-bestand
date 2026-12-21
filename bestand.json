@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T09:29:31.420757+00:00",
+  "updated": "2026-12-21T11:29:41.969242+00:00",
   "count": 14,
   "vehicles": [
     {
@@ -23,7 +23,7 @@
       ],
       "category": "OtherVanUpTo7500",
       "mobileUrl": "https://www.mobile.de/fahrzeuge/details.html?id=39233274649312",
-      "reserved": false,
+      "reserved": true,
       "listed": "2026-08-10T19:21:12+02:00"
     },
     {
