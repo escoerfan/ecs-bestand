@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:29:24.399977+00:00",
+  "updated": "2026-12-21T09:29:31.420757+00:00",
   "count": 14,
   "vehicles": [
     {
@@ -110,12 +110,12 @@
       "firstRegistration": "202007",
       "description": "**MAN TGL 12.250 mit Schlafkabine und Ladebordwand**\\\\\\\\\\\\**Ausstattung:\\\\**\\\\- Schlafkabine mit Bett\\\\- Klimaanlage\\\\- Retarder\\\\\\\\\\\\**Sonderausstattung:**\\\\\\\\- Ladebordwand\\\\- Federung vorne: Blatt\\\\- Federung hinten: Luft\\\\\\\\\\\\**Sonstiges:\\\\**\\\\- Gepflegter Zustand\\\\- Aus **erster **Hand\\\\\\\\\\\\\\\\Für Rückfragen oder eine persönliche Beratung erreichen Sie uns unter +49 (0) 171 362 1298 – per WhatsApp oder telefonisch!\\\\Wir sind Experten in Verzollung und Export und bieten Ihnen dank unserer langjährigen Erfahrung und Kontakte eine reibungslose Abwicklung. Wir freuen uns auf Ihren Anruf oder Besuch!\\\\\\\\\\\\**Irrtümer, Änderungen und Zwischenverkauf vorbehalten.**\\\\",
       "images": [
+        "https://img.classistatic.de/api/v1/mo-prod/images/d3/d34292c7-45c3-4b92-9d2a-3535bb4dcab7?rule=mo-640.jpg",
         "https://img.classistatic.de/api/v1/mo-prod/images/d4/d4571d70-4c18-4952-a7d3-958acd841b99?rule=mo-640.jpg",
         "https://img.classistatic.de/api/v1/mo-prod/images/0d/0d7167fc-a3d8-4875-999b-520f9384faa3?rule=mo-640.jpg",
         "https://img.classistatic.de/api/v1/mo-prod/images/00/006b3a97-ccb5-4ca1-80fc-a08241f6aedc?rule=mo-640.jpg",
         "https://img.classistatic.de/api/v1/mo-prod/images/32/32c12dc1-90d9-44bb-aff4-511d149fc84f?rule=mo-640.jpg",
-        "https://img.classistatic.de/api/v1/mo-prod/images/f3/f3f52cb1-36be-48d6-9680-a4dcde237f7f?rule=mo-640.jpg",
-        "https://img.classistatic.de/api/v1/mo-prod/images/cd/cdbf2cdb-7775-46bc-b060-ccee3d0d09f2?rule=mo-640.jpg"
+        "https://img.classistatic.de/api/v1/mo-prod/images/f3/f3f52cb1-36be-48d6-9680-a4dcde237f7f?rule=mo-640.jpg"
       ],
       "category": "BoxTruck",
       "mobileUrl": "https://www.mobile.de/fahrzeuge/details.html?id=50693764534432",
@@ -311,7 +311,7 @@
       ],
       "category": "Clubbus",
       "mobileUrl": "https://www.mobile.de/fahrzeuge/details.html?id=61137839684192",
-      "reserved": false,
+      "reserved": true,
       "listed": "2026-12-12T13:21:01+01:00"
     },
     {
